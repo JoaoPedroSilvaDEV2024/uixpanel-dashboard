@@ -1,0 +1,74 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fundo geral */
+body {
+  background: #0f172a;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+aside {
+  background: #020617;
+}
+
+/* Links da sidebar */
+.nav-link {
+  color: #cbd5f5;
+  padding: 10px;
+  border-radius: 8px;
+  display: block;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  background: #1e293b;
+}
+
+/* Item ativo */
+.active .nav-link {
+  background: #1e293b;
+  font-weight: bold;
+}
+
+/* Cards */
+.card {
+  background: #1e293b;
+  border: none;
+  border-radius: 16px;
+  color: #fff;
+}
+
+/* Card com animação */
+.metric-card {
+  transition: 0.3s;
+}
+
+.metric-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Gráfico */
+canvas {
+  max-height: 300px;
+}
+
+/* Loading */
+.loading {
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  aside {
+    display: none;
+  }
+}
